@@ -60,6 +60,8 @@ check_density.py                     #处理结构的密度（利用 ase package
 check_axis.py                        #处理结构的abc以及aplha beta gamma晶格参数 执行方式python check_axis.py  *.vasp)
 check_nd.py                          #处理结构得到中子衍射数据(利用 deby package) 
 change_poscar2xyz.py                 #转换结构形式，获得xyz格式的文件
+change-cif.py                        #如果一个 CIF 文件中没有原子位移参数（ADP），脚本会为每个原子类型添加一个各向同性的 Uiso 参数，其默认值为 0.001。
+check_gr.py                          #处理结构得到pdfgui，（利用ase package python check_gr.py 输入文件为cif,处理之前需要利用change-cif.py
 ```
 
 ## 性质计算脚本
