@@ -1,0 +1,137 @@
+{
+  "_note": "SYNTHETIC MOCK DATA for demo / scaffolding only. Values are NOT sourced from literature, Materials Project, or any real calculation and MUST NOT be used for scientific decisions. Replace this file (or the backend behind server.py) with verified data before real use.",
+  "materials": [
+    {
+      "key": "llzo",
+      "name": "LLZO",
+      "formula": "Li7La3Zr2O12",
+      "aliases": ["LLZO", "Li7La3Zr2O12", "c-LLZO", "Li7La3Zr2O12 (cubic)"],
+      "band_gap_ev": 5.2,
+      "ionic_conductivity_ms_cm": 0.50,
+      "shear_modulus_gpa": 45.0,
+      "bulk_modulus_gpa": 95.0,
+      "reduction_voltage_v": 0.05,
+      "oxidation_voltage_v": 2.9,
+      "reduction_products": ["Li2O", "La2O3", "ZrO2"],
+      "oxidation_products": ["La2Zr2O7", "O2"]
+    },
+    {
+      "key": "llzo_ta",
+      "name": "LLZO-Ta",
+      "formula": "Li6.5La3Zr1.5Ta0.5O12",
+      "aliases": ["LLZO-Ta", "Ta-LLZO", "Li6.5La3Zr1.5Ta0.5O12", "LLZTO"],
+      "band_gap_ev": 5.0,
+      "ionic_conductivity_ms_cm": 0.90,
+      "shear_modulus_gpa": 48.0,
+      "bulk_modulus_gpa": 96.0,
+      "reduction_voltage_v": 0.05,
+      "oxidation_voltage_v": 3.0,
+      "reduction_products": ["Li2O", "La2O3", "ZrO2"],
+      "oxidation_products": ["La2Zr2O7", "O2"]
+    },
+    {
+      "key": "li3incl6",
+      "name": "Li3InCl6",
+      "formula": "Li3InCl6",
+      "aliases": ["Li3InCl6", "LIC", "Li3InCl6 (trigonal)"],
+      "band_gap_ev": 4.1,
+      "ionic_conductivity_ms_cm": 1.20,
+      "shear_modulus_gpa": 18.0,
+      "bulk_modulus_gpa": 32.0,
+      "reduction_voltage_v": 0.30,
+      "oxidation_voltage_v": 4.3,
+      "reduction_products": ["In", "LiCl"],
+      "oxidation_products": ["InCl3", "Cl2"]
+    },
+    {
+      "key": "li6ps5cl",
+      "name": "Li6PS5Cl",
+      "formula": "Li6PS5Cl",
+      "aliases": ["Li6PS5Cl", "LPSCl", "argyrodite"],
+      "band_gap_ev": 3.6,
+      "ionic_conductivity_ms_cm": 3.00,
+      "shear_modulus_gpa": 22.0,
+      "bulk_modulus_gpa": 40.0,
+      "reduction_voltage_v": 0.40,
+      "oxidation_voltage_v": 2.3,
+      "reduction_products": ["Li2S", "Li3P", "LiCl"],
+      "oxidation_products": ["P2S5", "S", "Cl2"]
+    },
+    {
+      "key": "li3ps4",
+      "name": "Li3PS4",
+      "formula": "Li3PS4",
+      "aliases": ["Li3PS4", "LPS"],
+      "band_gap_ev": 3.8,
+      "ionic_conductivity_ms_cm": 0.30,
+      "shear_modulus_gpa": 16.0,
+      "bulk_modulus_gpa": 28.0,
+      "reduction_voltage_v": 0.45,
+      "oxidation_voltage_v": 2.3,
+      "reduction_products": ["Li2S", "Li3P"],
+      "oxidation_products": ["P2S5", "S"]
+    },
+    {
+      "key": "peo_litfsi",
+      "name": "PEO-LiTFSI",
+      "formula": "(PEO)9LiTFSI",
+      "aliases": ["PEO", "PEO-LiTFSI", "PEO9LiTFSI", "(PEO)9LiTFSI"],
+      "band_gap_ev": 6.0,
+      "ionic_conductivity_ms_cm": 0.05,
+      "shear_modulus_gpa": 0.8,
+      "bulk_modulus_gpa": 2.5,
+      "reduction_voltage_v": 0.20,
+      "oxidation_voltage_v": 3.8,
+      "reduction_products": ["PEO", "Li2S", "LiF"],
+      "oxidation_products": ["PEO(oxidized)", "SO2"]
+    },
+    {
+      "key": "latp",
+      "name": "LATP",
+      "formula": "Li1.3Al0.3Ti1.7(PO4)3",
+      "aliases": ["LATP", "Li1.3Al0.3Ti1.7(PO4)3"],
+      "band_gap_ev": 4.6,
+      "ionic_conductivity_ms_cm": 0.40,
+      "shear_modulus_gpa": 70.0,
+      "bulk_modulus_gpa": 110.0,
+      "reduction_voltage_v": 0.10,
+      "oxidation_voltage_v": 4.2,
+      "reduction_products": ["Li3PO4", "Al2O3", "TiO2"],
+      "oxidation_products": ["TiO2", "O2"]
+    }
+  ],
+  "cathodes": [
+    {
+      "key": "nmc811",
+      "name": "NMC811",
+      "formula": "LiNi0.8Mn0.1Co0.1O2",
+      "aliases": ["NMC811", "NCM811", "LiNi0.8Mn0.1Co0.1O2"],
+      "average_voltage_v": 3.7,
+      "specific_capacity_mah_g": 200.0
+    },
+    {
+      "key": "lco",
+      "name": "LCO",
+      "formula": "LiCoO2",
+      "aliases": ["LCO", "LiCoO2"],
+      "average_voltage_v": 3.9,
+      "specific_capacity_mah_g": 140.0
+    },
+    {
+      "key": "lfp",
+      "name": "LFP",
+      "formula": "LiFePO4",
+      "aliases": ["LFP", "LiFePO4"],
+      "average_voltage_v": 3.4,
+      "specific_capacity_mah_g": 160.0
+    },
+    {
+      "key": "nca",
+      "name": "NCA",
+      "formula": "LiNi0.8Co0.15Al0.05O2",
+      "aliases": ["NCA", "LiNi0.8Co0.15Al0.05O2"],
+      "average_voltage_v": 3.7,
+      "specific_capacity_mah_g": 180.0
+    }
+  ]
+}

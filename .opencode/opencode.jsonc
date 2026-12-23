@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Default primary agent for sessions opened in this repository.
+  "default_agent": "ssb-mechanics",
+  "mcp": {
+    "servers": {
+      "ssb": {
+        "type": "local",
+        "command": ["python3", "sse-agent/server.py"],
+        "cwd": ".",
+        "protocol": "legacy",
+        "environment": {
+          "SSB_DATA_DIR": "sse-agent/data",
+          "SSB_STATE_DIR": "sse-agent/.state",
+          "SSB_MOCK_JOB_SECONDS": "3",
+          "SSB_MOCK_SCAN_SECONDS": "2"
+        }
+      }
+    }
+  }
+}
