@@ -78,3 +78,16 @@ calculate_micro_ion_conductivity.py  #微观角度计算离子电导率的计算
 chgnet_train.py			    #chgnet训练脚本
 chgnet_grep.py			    #chgnet提取vasp的输出文件
 ```
+
+
+## SSE / ASSB 材料研发 Agent（OpenCode + MCP，mock 版）
+• `.opencode/` + `sse-agent/`：OpenCode agent `ssb-mechanics` 与本地 MCP server `ssb`
+```text
+.opencode/agents/ssb-mechanics.md   # Agent 角色设定、能力概览、诚实原则红线
+.opencode/opencode.jsonc            # 注册 MCP server `ssb`，默认 agent 设为 ssb-mechanics
+sse-agent/server.py                 # 14 个 MCP 工具（界面/热力学、MLIP-MD 四步、配方扫描）
+sse-agent/data/materials.json       # 合成 mock 数据（非真实科研数据）
+sse-agent/README.md                 # 安装、使用、接入真实后端说明
+```
+安装依赖：`python3 -m pip install -r sse-agent/requirements.txt`，然后在仓库根目录运行 `opencode` 即可。
+详见 [sse-agent/README.md](sse-agent/README.md)。
